@@ -1,0 +1,11 @@
+# glad.dav1d.de
+cmake_minimum_required(VERSION 3.4...3.28 FATAL_ERROR)
+set(BASE_DIR ${CMAKE_CURRENT_SOURCE_DIR})
+include_directories(SYSTEM ${CMAKE_CURRENT_SOURCE_DIR})
+include_directories(SYSTEM ${CMAKE_CURRENT_SOURCE_DIR}/glad/include)
+include_directories(SYSTEM ${CMAKE_CURRENT_SOURCE_DIR}/thirdParty/include)
+link_directories(SYSTEM ${CMAKE_CURRENT_SOURCE_DIR}/thirdParty/lib)
+add_subdirectory(glfw-3.4)
+add_subdirectory(wrapper)
+add_subdirectory(01_GLFW_WINDOW)
+add_subdirectory(02_GLFW_WINDOW)
